@@ -1,5 +1,12 @@
 #Motorar og hreyfingar
 
+
+
+
+
+
+
+
 ##Spurning 5.1
 #1.Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
 
