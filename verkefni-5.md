@@ -1,5 +1,8 @@
 #Motorar og hreyfingar
-
+# 
+## 
+## 
+## 
 
 
 
